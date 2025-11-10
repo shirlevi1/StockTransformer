@@ -1,0 +1,6 @@
+ticker,accuracy,category_idx,category,accuracy_pct
+DIS_X_full,0.3157894736842105,2,Stable,31.58
+CVX_X_full,0.2631578947368421,1,Increase,26.32
+AAPL_X_full,0.21052631578947367,0,Strong Increase,21.05
+GOOGL_X_full,0.21052631578947367,4,Strong Decrease,21.05
+AMZN_X_full,0.10526315789473684,4,Strong Decrease,10.53
