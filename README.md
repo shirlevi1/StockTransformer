@@ -1,21 +1,38 @@
+# Transformer from Scratch — Stock Trend Classification
 
-# Transformer (NumPy-only) for Stock Trend Classification
+A NumPy-based implementation of a Transformer encoder for stock trend classification, built from scratch without deep learning frameworks such as PyTorch or TensorFlow.
 
-Implements the algorithm end-to-end without ML libraries (only numpy/pandas).
+The project explores the internal mechanics of Transformer architectures, including self-attention, positional encoding, normalization, residual connections, and feed-forward networks.
 
-**Rubric sections:**
-1) Tokenization & Embedding
-2) Positional Encoding
-3) Encoder Stack (Pre-LN)
-4) Multi-Head Self-Attention
-5) Normalization & Residual Connections
-6) Feed-Forward NN
-7) Final Encoder Output
+**Tech Stack:** Python, NumPy, Pandas
 
-## How to run
-1. Ensure `python >= 3.8`, `numpy`, `pandas`.
-2. Put `Stocks.zip` in same folder. Each CSV must include: `close_price`, `target_close`, `volume`.
-3. Run: `python transformer_numpy.py`
+## Transformer Architecture
 
-The script trains on a toy dataset (simple) and on *all* stocks found in Stocks.zip,
-saves `results.csv`, and selects the Top-5 tickers by Test accuracy (saved in `top5.txt`).
+The implementation covers:
+
+1. Tokenization and Input Embeddings
+2. Positional Encoding
+3. Pre-Layer Normalized Encoder Stack
+4. Multi-Head Self-Attention
+5. Residual Connections and Layer Normalization
+6. Position-Wise Feed-Forward Networks
+7. Final Encoder Representations
+
+## Training and Evaluation
+
+The implementation runs on a toy dataset and processes stock data from `Stocks.zip`.
+
+The script generates:
+
+- `results.csv` — classification performance for the processed stocks.
+- `top5.txt` — the five tickers with the highest test accuracy.
+
+## How to Run
+
+**Requirements:** Python 3.8+, NumPy, Pandas.
+
+1. Place `Stocks.zip` in the project directory.
+2. Ensure the stock CSV files contain `close_price`, `target_close`, and `volume`.
+3. Run:
+
+   `python transformer_numpy.py`
